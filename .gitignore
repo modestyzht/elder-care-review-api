@@ -1,0 +1,29 @@
+# Private alarm recordings, derived material and generated project outputs
+/production_events_*/
+/tmp_fence_review/
+/outputs/
+*.mp4
+*.avi
+*.mov
+*.mkv
+.env
+.env.*
+**/api-key
+**/__pycache__/
+
+# Local exports, recordings, reports and presentation files
+/latest9/
+/monitoring_evidence/
+/outputs/
+/production_events_*/
+/tmp/
+/tmp_*/
+/elder_assessment_ai/
+*.docx
+*.pptx
+*.pdf
+*.jpg
+*.jpeg
+*.png
+*.json
+*.jsonl

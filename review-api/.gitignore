@@ -1,0 +1,12 @@
+api-key
+.env*
+*.pem
+__pycache__/
+*.pyc
+*.bak*
+*.log
+*.jsonl
+*.mp4
+*.jpg
+*.png
+swagger/
